@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9 meses contigo, Maite ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ background:radial-gradient(circle,#74002f,#260016 75%);
+ color:white;
+ font-family:Georgia,serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+
+main{
+ padding:45px 20px;
+ max-width:650px;
+ margin:auto;
+ position:relative;
+ z-index:2;
+}
+
+h1{
+ color:#ff9fca;
+ font-size:35px;
+ text-shadow:0 0 20px #ff267c;
+}
+
+h2{color:#ffc0dc}
+
+.rose{
+ font-size:65px;
+ animation:heartbeat 2s infinite;
+}
+
+@keyframes heartbeat{
+ 50%{transform:scale(1.15)}
+}
+
+.card{
+ background:#ffffff12;
+ border:1px solid #ff8bb9;
+ border-radius:22px;
+ padding:25px;
+ margin:25px auto;
+ box-shadow:0 0 25px #ff287844;
+}
+
+#mensaje{
+ font-size:19px;
+ line-height:1.9;
+ white-space:pre-line;
+}
+
+button{
+ background:#ed2675;
+ color:white;
+ border:0;
+ padding:15px 25px;
+ border-radius:30px;
+ font-size:17px;
+ margin:12px;
+ box-shadow:0 0 18px #ff2878;
+}
+
+button:active{transform:scale(.95)}
+
+.petalo{
+ position:fixed;
+ top:-50px;
+ z-index:1;
+ pointer-events:none;
+ animation:caer linear forwards;
+}
+
+@keyframes caer{
+ to{
+ transform:translateY(115vh) rotate(650deg);
+ opacity:0;
+ }
+}
+
+footer{
+ margin:40px 0;
+ color:#ffb4d2;
+.}
+
+<audio id="musica" controls autoplay loop preload="auto">
+  <source src="admv.mp3" type="audio/mpeg">
+  Tu navegador no puede reproducir este audio.
+</audio>
+
+</style>
+</head>
+<style>
+#bienvenida {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #ff4f87, #ffb6d5, #ffe1ec);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+#corazonGrande {
+  font-size: 110px;
+  animation: latido 1s infinite;
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+#entrar {
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  background: white;
+  color: #ff4385;
+  font-size: 18px;
+  margin-top: 25px;
+  cursor: pointer;
+}
+</style>
+
+<div id="bienvenida">
+  <div id="corazonGrande">❤️</div>
+  <h1>Maite, tengo algo especial para vos</h1>
+  <p>Preparé esto con muchísimo amor. 🌹</p>
+  <button id="entrar" onclick="abrirRegalo()">
+    Abrir mi sorpresa 💗
+  </button>
+</div>
+
+<script>
+function abrirRegalo() {
+  document.getElementById("bienvenida").style.display = "none";
+}
+</script>
+<style>
+#contadorAmor {
+  background: linear-gradient(135deg, #ffe0eb, #fff5f8);
+  color: #b52d65;
+  padding: 25px;
+  margin: 25px 15px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 0 20px pink;
+}
+
+#contadorAmor h2 {
+  font-size: 25px;
+}
+
+#tiempoAmor {
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 1.8;
+}
+</style>
+
+<div id="contadorAmor">
+  <h2>❤️ Nuestro tiempo juntos ❤️</h2>
+  <p>Desde aquel 22 de marzo de 2026...</p>
+  <div id="tiempoAmor"></div>
+  <p>Cada segundo con vos es un regalo. 💗</p>
+</div>
+
+<script>
+function actualizarAmor() {
+  const inicio = new Date(2026, 2, 22);
+  const ahora = new Date();
+
+  let meses = (ahora.getFullYear() - inicio.getFullYear()) * 12
+    + ahora.getMonth() - inicio.getMonth();
+
+  let aniversario = new Date(
+    inicio.getFullYear(),
+    inicio.getMonth() + meses,
+    22
+  );
+
+  if (ahora < aniversario) {
+    meses--;
+    aniversario = new Date(
+      inicio.getFullYear(),
+      inicio.getMonth() + meses,
+      22
+    );
+  }
+
+  let diferencia = Math.max(0, ahora - aniversario);
+
+  const dia = Math.floor(diferencia / 86400000);
+  const hora = Math.floor(diferencia / 3600000) % 24;
+  const minuto = Math.floor(diferencia / 60000) % 60;
+  const segundo = Math.floor(diferencia / 1000) % 60;
+
+  document.getElementById("tiempoAmor").innerHTML =
+    meses + " meses ❤️<br>" +
+    dia + " días 💕<br>" +
+    hora + " horas ⏰<br>" +
+    minuto + " minutos<br>" +
+    segundo + " segundos";
+}
+
+actualizarAmor();
+setInterval(actualizarAmor, 1000);
+</script>
+<body>
+
+<main>
+
+<div class="rose">🌹</div>
+
+<h1>Para Maite ❤️</h1>
+
+<h2>Felices 9 meses, mi amor</h2>
+
+<p>Una pequeña sorpresa hecha especialmente para ti...</p>
+
+<div class="card">
+<h2>💌 Una carta para ti</h2>
+
+<p id="mensaje"></p>
+
+<button onclick="escribir()">Leer mi carta ❤️</button>
+</div>
+
+<div class="card">
+<h2>🎵 Nuestra canción</h2>
+<p>ADMV - Sebastián Yatra</p>
+
+<audio controls preload="metadata">
+<source src="admv.mp3" type="audio/mpeg">
+Tu navegador no puede reproducir este audio.
+</audio>
+
+<p style="font-size:13px">
+Reproduce nuestra canción mientras lees mi carta.
+</p>
+</div>
+
+<div class="rose">🌹❤️🌹</div>
+
+<h2>Por muchos meses más juntos</h2>
+
+<p>Te elegiría una y mil veces, Maite.</p>
+
+<footer>
+Hecho con todo mi corazón ❤️<br>
+9 meses de nosotros.
+</footer>
+
+</main>
+
+<script>
+
+const texto = `Desde que te vi, supe que eras para mí. No sé si fue el destino o simplemente la magia que nos hizo estar juntos.
+
+Hoy llevamos 9 meses y no puedo dejar de sonreír al pensarte o ponerme nervioso con que solamente me mires.
+
+Quiero recordarte que ante mis ojos eres hermosa. No importa si estás despeinada, sucia o con la misma ropa de hace 3 días, siempre que te mire te miraré como la mujer más bella de todo el mundo.
+
+Gracias por estos 9 meses, Maite. ❤️`;
+
+let iniciado=false;
+
+function escribir(){
+ if(iniciado)return;
+ iniciado=true;
+
+ let i=0;
+ const elemento=document.getElementById("mensaje");
+
+ function letra(){
+  if(i<texto.length){
+   elemento.textContent+=texto.charAt(i);
+   i++;
+   setTimeout(letra,35);
+  }
+ }
+ letra();
+}
+
+function rosa(){
+ const r=document.createElement("div");
+ r.className="petalo";
+ r.textContent=["🌹","🌸","❤️","🌷"][Math.floor(Math.random()*4)];
+ r.style.left=Math.random()*100+"vw";
+ r.style.fontSize=(18+Math.random()*25)+"px";
+ r.style.animationDuration=(5+Math.random()*6)+"s";
+
+ document.body.appendChild(r);
+
+ setTimeout(()=>r.remove(),11000);
+}
+
+setInterval(rosa,450);
+
+
+
+</script>
+<style>
+#sorpresa {
+  background: linear-gradient(135deg, #ff5c9a, #ffb6d5);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 15px 25px;
+  font-size: 17px;
+  cursor: pointer;
+  margin: 25px auto;
+  display: block;
+  box-shadow: 0 0 15px pink;
+}
+
+#cartaExtra {
+  display: none;
+  background: #fff0f6;
+  color: #9c2458;
+  padding: 25px;
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px pink;
+  animation: aparecer 1.5s ease;
+  line-height: 1.7;
+}
+
+@keyframes aparecer {
+  from {opacity: 0; transform: scale(.7);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+.corazon {
+  position: fixed;
+  bottom: -30px;
+  animation: subir 4s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes subir {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+
+<button id="sorpresa" onclick="mostrarSorpresa()">
+  Tengo algo más para vos 💗
+</button>
+
+<div id="cartaExtra">
+  <h2>💗 Mi sorpresa para vos, Maite</h2>
+
+  <p>Si pudiera volver el tiempo atrás, te volvería a elegir una y mil veces.</p>
+
+  <p>No prometo que todos los días sean perfectos, pero sí prometo intentar hacerte feliz, cuidarte, escucharte y recordarte lo importante que sos para mí.</p>
+
+  <p>Quiero seguir sumando meses, años, recuerdos, abrazos, besos y momentos que algún día podamos recordar con una sonrisa.</p>
+
+  <p>Sos esa persona que hace que un día común se convierta en algo especial.</p>
+
+  <p>Y si alguna vez te preguntás cuánto te amo, recordá esto: no importa cuántas veces tenga que elegir, mi elección siempre vas a ser vos. ❤️</p>
+
+  <h2>Te amo, mi niña hermosa. 🌹</h2>
+</div>
+
+<script>
+function mostrarSorpresa() {
+  document.getElementById("cartaExtra").style.display = "block";
+
+  for (let i = 0; i < 25; i++) {
+    let corazon = document.createElement("div");
+    corazon.className = "corazon";
+    corazon.innerHTML = "❤️";
+    corazon.style.left = Math.random() * 100 + "vw";
+    corazon.style.fontSize = (15 + Math.random() * 25) + "px";
+    document.body.appendChild(corazon);
+
+    setTimeout(() => corazon.remove(), 4000);
+  }
+}
+</script>
+<style>
+#sorpresa {
+  background: linear-gradient(135deg, #ff5c9a, #ffb6d5);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 15px 25px;
+  font-size: 17px;
+  cursor: pointer;
+  margin: 25px auto;
+  display: block;
+  box-shadow: 0 0 15px pink;
+}
+
+#cartaExtra {
+  display: none;
+  background: #fff0f6;
+  color: #9c2458;
+  padding: 25px;
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px pink;
+  animation: aparecer 1.5s ease;
+  line-height: 1.7;
+}
+
+@keyframes aparecer {
+  from {opacity: 0; transform: scale(.7);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+.corazon {
+  position: fixed;
+  bottom: -30px;
+  animation: subir 4s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes subir {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+
+<button id="sorpresa" onclick="mostrarSorpresa()">
+  Tengo algo más para vos 💗
+</button>
+
+<div id="cartaExtra">
+  <h2>💗 Mi sorpresa para vos, Maite</h2>
+
+  <p>Si pudiera volver el tiempo atrás, te volvería a elegir una y mil veces.</p>
+
+  <p>No prometo que todos los días sean perfectos, pero sí prometo intentar hacerte feliz, cuidarte, escucharte y recordarte lo importante que sos para mí.</p>
+
+  <p>Quiero seguir sumando meses, años, recuerdos, abrazos, besos y momentos que algún día podamos recordar con una sonrisa.</p>
+
+  <p>Sos esa persona que hace que un día común se convierta en algo especial.</p>
+
+  <p>Y si alguna vez te preguntás cuánto te amo, recordá esto: no importa cuántas veces tenga que elegir, mi elección siempre vas a ser vos. ❤️</p>
+
+  <h2>Te amo, mi niña hermosa. 🌹</h2>
+</div>
+
+<script>
+function mostrarSorpresa() {
+  document.getElementById("cartaExtra").style.display = "block";
+
+  for (let i = 0; i < 25; i++) {
+    let corazon = document.createElement("div");
+    corazon.className = "corazon";
+    corazon.innerHTML = "❤️";
+    corazon.style.left = Math.random() * 100 + "vw";
+    corazon.style.fontSize = (15 + Math.random() * 25) + "px";
+    document.body.appendChild(corazon);
+
+    setTimeout(() => corazon.remove(), 4000);
+  }
+}
+</script>
+</body>
+</html>
+
